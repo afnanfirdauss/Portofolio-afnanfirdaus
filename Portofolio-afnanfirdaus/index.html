@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio Muhamad Afnan Firdaus — full-stack developer yang membangun pengalaman web modern, rapi, dan berguna."
+    />
+    <title>Afnan Firdaus | Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <style>
+      #site-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        background: #F4EFE0;
+        transition: opacity 0.45s ease, visibility 0.45s ease;
+      }
+      #site-loader.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .site-loader-brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-family: 'Space Grotesk', system-ui, sans-serif;
+        font-weight: 700;
+        font-size: 2rem;
+        color: #121212;
+      }
+      .site-loader-box {
+        width: 52px;
+        height: 52px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: #FFDE59;
+        border: 3px solid #121212;
+        border-radius: 10px;
+        box-shadow: 4px 4px 0 #121212;
+        font-size: 1.7rem;
+      }
+      .site-loader-dot { color: #B388FF; }
+      .site-loader-percent {
+        font-family: 'Space Grotesk', system-ui, sans-serif;
+        font-weight: 700;
+        font-size: clamp(2.5rem, 8vw, 4.5rem);
+        line-height: 1;
+        color: #121212;
+        font-variant-numeric: tabular-nums;
+      }
+      .site-loader-percent-symbol {
+        color: #B388FF;
+      }
+      .site-loader-bar {
+        width: min(280px, 70vw);
+        height: 12px;
+        background: #fff;
+        border: 2.5px solid #121212;
+        border-radius: 999px;
+        overflow: hidden;
+        box-shadow: 3px 3px 0 #121212;
+      }
+      .site-loader-bar-fill {
+        width: 0%;
+        height: 100%;
+        background: #B388FF;
+        transition: width 0.12s linear;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #site-loader { transition: none; }
+        .site-loader-bar-fill { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="site-loader" aria-label="Memuat halaman" role="status">
+      <div class="site-loader-brand">
+        <span class="site-loader-box">A</span>
+        <span>AFNAN<span class="site-loader-dot">/DEV</span></span>
+      </div>
+      <div class="site-loader-percent" aria-live="polite">
+        <span id="site-loader-number">0</span><span class="site-loader-percent-symbol">%</span>
+      </div>
+      <div class="site-loader-bar" aria-hidden="true">
+        <div class="site-loader-bar-fill" id="site-loader-bar-fill"></div>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
