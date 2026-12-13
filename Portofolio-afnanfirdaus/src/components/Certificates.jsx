@@ -1,6 +1,13 @@
 import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import sertifikatImg from '../assets/sertifikat/sertifikat.jpeg'
+import revouCertImg from '../assets/sertifikat/revou-coding-camp.png'
+import SectionDecorations from './SectionDecorations.jsx'
+
+const CERT_IMAGES = {
+  python: sertifikatImg,
+  revou: revouCertImg,
+}
 
 export default function Certificates({ certificates }) {
   const [selectedImage, setSelectedImage] = useState(null)
@@ -19,8 +26,16 @@ export default function Certificates({ certificates }) {
     }
   }, [selectedImage])
 
+  const gridClass =
+    certificates.items.length === 1
+      ? 'certificates-grid certificates-grid-single'
+      : certificates.items.length === 2
+        ? 'certificates-grid certificates-grid-two'
+        : 'certificates-grid'
+
   return (
     <section className="section-padding border-top-thick" id="sertifikat">
+      <SectionDecorations variant="certificates" />
       <div className="brutal-container">
         <div className="section-header section-header-center scroll-reveal">
           <span className="section-tag tag-purple">{certificates.kicker}</span>
@@ -30,9 +45,9 @@ export default function Certificates({ certificates }) {
           <p className="section-desc">{certificates.description}</p>
         </div>
 
-        <div className="certificates-grid certificates-grid-single">
+        <div className={gridClass}>
           {certificates.items.map((cert) => {
-            const imageSrc = cert.image || sertifikatImg
+            const imageSrc = CERT_IMAGES[cert.fileKey] || cert.image || sertifikatImg
             return (
               <button
                 type="button"
@@ -52,7 +67,9 @@ export default function Certificates({ certificates }) {
                   </span>
                 </div>
                 <div className="certificate-body">
-                  <p className="certificate-issuer mono-text">{cert.issuer} · {cert.year}</p>
+                  <p className="certificate-issuer mono-text">
+                    {cert.issuer} · {cert.year}
+                  </p>
                   <h3>{cert.title}</h3>
                   <p className="certificate-credential">{cert.credential}</p>
                 </div>
@@ -80,7 +97,11 @@ export default function Certificates({ certificates }) {
               >
                 <i className="bi bi-x-lg" />
               </button>
-              <img src={selectedImage.src} alt={selectedImage.title} className="certificate-lightbox-image" />
+              <img
+                src={selectedImage.src}
+                alt={selectedImage.title}
+                className="certificate-lightbox-image"
+              />
             </div>
           </div>,
           document.body,

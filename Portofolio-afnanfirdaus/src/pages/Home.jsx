@@ -10,6 +10,7 @@ import Certificates from '../components/Certificates.jsx'
 import Projects from '../components/Projects.jsx'
 import Footer from '../components/Footer.jsx'
 import ProjectModal from '../components/ProjectModal.jsx'
+import CustomCursor from '../components/CustomCursor.jsx'
 
 export default function Home() {
   const [filter, setFilter] = useState('all')
@@ -137,6 +138,7 @@ export default function Home() {
 
   return (
     <div className="portfolio">
+      <CustomCursor />
       <Navbar
         profile={profile}
         navigation={navigation}
@@ -173,6 +175,7 @@ export default function Home() {
       <Footer
         profile={profile}
         footer={footer}
+        lang={lang}
         copiedEmail={copiedEmail}
         handleCopyEmail={handleCopyEmail}
       />

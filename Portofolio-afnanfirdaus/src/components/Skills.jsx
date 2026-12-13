@@ -1,6 +1,9 @@
+import SectionDecorations from './SectionDecorations.jsx'
+
 export default function Skills({ skills }) {
   return (
     <section className="section-padding skills-section border-top-thick" id="keahlian">
+      <SectionDecorations variant="skills" />
       <div className="brutal-container">
         <div className="section-header scroll-reveal">
           <span className="section-tag tag-coral">{skills.kicker}</span>

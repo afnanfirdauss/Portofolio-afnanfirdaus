@@ -1,3 +1,5 @@
+import SectionDecorations from './SectionDecorations.jsx'
+
 const SERVICE_ICON_CLASSES = [
   { bg: 'icon-yellow', icon: 'bi-brush-fill' },
   { bg: 'icon-purple', icon: 'bi-phone-fill' },
@@ -8,6 +10,7 @@ const SERVICE_ICON_CLASSES = [
 export default function Services({ services }) {
   return (
     <section className="section-padding border-top-thick" id="layanan">
+      <SectionDecorations variant="services" />
       <div className="brutal-container">
         <div className="section-header section-header-center scroll-reveal">
           <span className="section-tag tag-yellow">{services.kicker}</span>

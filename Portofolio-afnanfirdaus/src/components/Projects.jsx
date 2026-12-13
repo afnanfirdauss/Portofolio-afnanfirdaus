@@ -1,6 +1,7 @@
 import goWisataThumb from '../assets/screenshots/gowisata.jpg'
 import mediQueueThumb from '../assets/screenshots/mediqueue.jpg'
 import jelajahThumb from '../assets/screenshots/jelajah-nusantara.png'
+import SectionDecorations from './SectionDecorations.jsx'
 
 const PROJECT_THUMBS = {
   GoWisata: goWisataThumb,
@@ -20,6 +21,7 @@ export default function Projects({
 }) {
   return (
     <section className="section-padding border-top-thick" id="proyek">
+      <SectionDecorations variant="projects" />
       <div className="brutal-container">
         <div className="portfolio-header-row scroll-reveal">
           <div>

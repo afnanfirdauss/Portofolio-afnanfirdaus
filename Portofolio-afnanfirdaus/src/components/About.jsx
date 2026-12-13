@@ -1,6 +1,9 @@
+import SectionDecorations from './SectionDecorations.jsx'
+
 export default function About({ about, profile, lang }) {
   return (
     <section className="section-padding about-section border-top-thick" id="tentang">
+      <SectionDecorations variant="about" />
       <div className="brutal-container">
         <div className="about-grid">
           <div className="brutal-card about-card-visual scroll-reveal">

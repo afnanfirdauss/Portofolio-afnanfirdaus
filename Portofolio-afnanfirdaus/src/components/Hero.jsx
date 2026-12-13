@@ -1,10 +1,12 @@
 import profilePhoto from '../assets/anang.jpeg'
+import SectionDecorations from './SectionDecorations.jsx'
 
 const PILL_VARIANTS = ['pill-yellow', 'pill-purple', 'pill-teal', 'pill-coral']
 
 export default function Hero({ hero, profile, wordIndex }) {
   return (
     <header className="hero-section" id="beranda">
+      <SectionDecorations variant="hero" />
       <div className="brutal-container">
         <div className="hero-grid">
           <div>
@@ -91,7 +93,7 @@ export default function Hero({ hero, profile, wordIndex }) {
             </div>
 
             <div className="floating-sticker sticker-top">
-              <i className="bi bi-lightning-charge-fill" aria-hidden="true" /> 
+              <i className="bi bi-lightning-charge-fill" aria-hidden="true" /> Fast &amp; Clean
             </div>
             <div className="floating-sticker sticker-bottom">
               <i className="bi bi-palette-fill" aria-hidden="true" /> UI/UX First
