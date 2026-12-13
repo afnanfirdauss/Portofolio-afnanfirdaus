@@ -11,6 +11,11 @@ import Projects from '../components/Projects.jsx'
 import Footer from '../components/Footer.jsx'
 import ProjectModal from '../components/ProjectModal.jsx'
 import CustomCursor from '../components/CustomCursor.jsx'
+import Experience from '../components/Experience.jsx'
+import Contributions from '../components/Contributions.jsx'
+import AIChat from '../components/AIChat.jsx'
+import ScrollProgress from '../components/ScrollProgress.jsx'
+import BackToTop from '../components/BackToTop.jsx'
 
 export default function Home() {
   const [filter, setFilter] = useState('all')
@@ -36,21 +41,25 @@ export default function Home() {
   })
 
   const t = content[lang]
-  const { profile, navigation, hero, about, services, skills, certificates, projectSection, projects, footer, ui } = t
+  const { profile, navigation, hero, about, journey, contributions, services, skills, certificates, projectSection, projects, footer, ui } = t
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme
     document.documentElement.style.colorScheme = theme
     try {
       localStorage.setItem('afnan.theme', theme)
-    } catch {}
+    } catch {
+      // Storage can be blocked; the theme still applies for this session.
+    }
   }, [theme])
 
   useEffect(() => {
     document.documentElement.lang = lang === 'en' ? 'en' : 'id'
     try {
       localStorage.setItem('afnan.lang', lang)
-    } catch {}
+    } catch {
+      // Storage can be blocked; the language still applies for this session.
+    }
   }, [lang])
 
   useEffect(() => {
@@ -110,6 +119,27 @@ export default function Home() {
     }
   }, [lang])
 
+  useEffect(() => {
+    const sections = Array.from(
+      document.querySelectorAll('main section[id], header[id], footer[id]'),
+    )
+    if (!sections.length) return undefined
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveNav(`#${entry.target.id}`)
+          }
+        })
+      },
+      { rootMargin: '-45% 0px -50% 0px', threshold: 0 },
+    )
+
+    sections.forEach((section) => observer.observe(section))
+    return () => observer.disconnect()
+  }, [])
+
   const filteredProjects = useMemo(() => {
     const query = search.trim().toLowerCase()
 
@@ -138,6 +168,7 @@ export default function Home() {
 
   return (
     <div className="portfolio">
+      <ScrollProgress />
       <CustomCursor />
       <Navbar
         profile={profile}
@@ -157,6 +188,7 @@ export default function Home() {
         <Hero hero={hero} profile={profile} wordIndex={wordIndex} />
         <TechMarquee items={skillMarquee} />
         <About about={about} profile={profile} lang={lang} />
+        <Experience journey={journey} />
         <Services services={services} />
         <Skills skills={skills} />
         <Certificates certificates={certificates} />
@@ -170,6 +202,7 @@ export default function Home() {
           setSearch={setSearch}
           setSelectedProject={setSelectedProject}
         />
+        <Contributions copy={contributions} lang={lang} />
       </main>
 
       <Footer
@@ -186,6 +219,9 @@ export default function Home() {
         ui={ui}
         onClose={() => setSelectedProject(null)}
       />
+
+      <BackToTop label={ui.backToTop} />
+      <AIChat copy={t.ai} t={t} />
     </div>
   )
 }

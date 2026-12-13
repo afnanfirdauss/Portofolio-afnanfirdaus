@@ -12,7 +12,7 @@ export const content = {
     navigation: [
       { label: 'Beranda', href: '#beranda' },
       { label: 'Tentang', href: '#tentang' },
-      { label: 'Layanan', href: '#layanan' },
+      { label: 'Perjalanan', href: '#perjalanan' },
       { label: 'Keahlian', href: '#keahlian' },
       { label: 'Sertifikat', href: '#sertifikat' },
       { label: 'Proyek', href: '#proyek' },
@@ -55,6 +55,54 @@ export const content = {
         { value: '06', suffix: '+', label: 'TOOL & TEKNOLOGI' },
         { value: '100', suffix: '%', label: 'RASA PENASARAN' },
       ],
+    },
+    // Perbarui riwayat di bawah ini sesuai pengalaman & pendidikan asli kamu.
+    journey: {
+      kicker: 'PERJALANAN',
+      heading: 'Belajar sambil',
+      headingEm: 'membangun.',
+      description:
+        'Rekam jejak pendidikan, sertifikasi, dan proyek yang membentuk cara saya bekerja.',
+      timelineLabel: 'PENGALAMAN & PENDIDIKAN',
+      items: [
+        {
+          kind: 'experience',
+          type: 'PENGALAMAN',
+          period: '2022 — SEKARANG',
+          title: 'Web Developer — Proyek Mandiri',
+          org: 'Freelance & Proyek Pribadi',
+          description:
+            'Membangun GoWisata, Jelajah Nusantara, dan MediQueue — dari riset alur, desain antarmuka, sampai implementasi frontend dan backend.',
+          tags: ['React', 'Laravel', 'Tailwind CSS'],
+        },
+        {
+          kind: 'education',
+          type: 'PENDIDIKAN',
+          period: '2026',
+          title: 'Intro to Software Engineering',
+          org: 'RevoU · Coding Camp',
+          description:
+            'Mempelajari dasar software engineering, alur kerja tim produk, dan praktik pengembangan web modern.',
+          tags: ['Software Engineering', 'Web Development'],
+        },
+        {
+          kind: 'certification',
+          type: 'SERTIFIKASI',
+          period: '2024',
+          title: 'Pengenalan Python',
+          org: 'Sololearn',
+          description:
+            'Menyelesaikan kelas dasar Python: sintaks, struktur data, fungsi, dan logika pemrograman.',
+          tags: ['Python', 'Dasar Pemrograman'],
+        },
+      ],
+    },
+    contributions: {
+      kicker: 'AKTIVITAS',
+      heading: 'Kontribusi',
+      headingEm: '1 tahun terakhir.',
+      description: 'Ritme commit dan kontribusi publik saya di GitHub.',
+      aria: 'Kontribusi GitHub dalam setahun terakhir',
     },
     services: {
       kicker: 'LAYANAN',
@@ -112,7 +160,7 @@ export const content = {
       items: [
         {
           title: 'Pengenalan Python',
-          issuer: 'Sololeran',
+          issuer: 'Sololearn',
           year: '2024',
           credential: 'Sertifikat Kompetensi',
           fileKey: 'python',
@@ -376,12 +424,40 @@ export const content = {
       ctaCopied: 'Email Disalin!',
       contactTitle: 'Terhubung',
     },
+    ai: {
+      open: 'Tanya AI tentang Afnan',
+      close: 'Tutup asisten',
+      title: 'Afnan AI',
+      subtitle: 'Asisten portofolio · online',
+      clear: 'Mulai ulang percakapan',
+      welcome:
+        'Halo! Saya asisten portofolio Afnan. Tanya apa saja soal pengalaman, proyek, keahlian, atau cara menghubunginya.',
+      suggestions: [
+        'Apa saja proyek Afnan?',
+        'Teknologi apa yang dikuasai?',
+        'Bagaimana cara menghubungi Afnan?',
+        'Apa pengalaman terbarunya?',
+        'Apa saja sertifikat yang dimiliki Afnan?',
+        'Layanan apa saja yang ditawarkan Afnan?',
+        'Ceritakan tentang proyek MediQueue',
+        'Ceritakan tentang proyek GoWisata',
+        'Apa latar belakang pendidikan Afnan?',
+        'Di mana saya bisa melihat GitHub Afnan?',
+      ],
+      placeholder: 'Tulis pertanyaan...',
+      send: 'Kirim',
+      typing: 'Afnan AI sedang mengetik',
+      error:
+        'Maaf, asisten sedang tidak bisa dihubungi. Coba lagi sebentar lagi, atau hubungi Afnan lewat email di bagian kontak.',
+      disclaimer: 'AI bisa keliru — info penting sebaiknya dikonfirmasi langsung.',
+    },
     ui: {
       talk: 'Mari bicara',
       viewWork: 'Lihat karya saya',
       scrollExplore: 'GULIR UNTUK MENJELAJAH',
       projectsShown: 'proyek ditampilkan',
       close: 'Tutup',
+      backToTop: 'Kembali ke atas',
     },
   },
   en: {
@@ -397,7 +473,7 @@ export const content = {
     navigation: [
       { label: 'Home', href: '#beranda' },
       { label: 'About', href: '#tentang' },
-      { label: 'Services', href: '#layanan' },
+      { label: 'Journey', href: '#perjalanan' },
       { label: 'Skills', href: '#keahlian' },
       { label: 'Certificate', href: '#sertifikat' },
       { label: 'Projects', href: '#proyek' },
@@ -440,6 +516,53 @@ export const content = {
         { value: '06', suffix: '+', label: 'TOOLS & TECHNOLOGIES' },
         { value: '100', suffix: '%', label: 'CURIOSITY' },
       ],
+    },
+    journey: {
+      kicker: 'JOURNEY',
+      heading: 'Learning by',
+      headingEm: 'building.',
+      description:
+        'The education, certifications, and projects that shaped the way I work.',
+      timelineLabel: 'EXPERIENCE & EDUCATION',
+      items: [
+        {
+          kind: 'experience',
+          type: 'EXPERIENCE',
+          period: '2022 — PRESENT',
+          title: 'Web Developer — Independent Projects',
+          org: 'Freelance & Personal Projects',
+          description:
+            'Building GoWisata, Jelajah Nusantara, and MediQueue — from flow research and interface design to frontend and backend implementation.',
+          tags: ['React', 'Laravel', 'Tailwind CSS'],
+        },
+        {
+          kind: 'education',
+          type: 'EDUCATION',
+          period: '2026',
+          title: 'Intro to Software Engineering',
+          org: 'RevoU · Coding Camp',
+          description:
+            'Exploring software engineering fundamentals, product team workflows, and modern web development practices.',
+          tags: ['Software Engineering', 'Web Development'],
+        },
+        {
+          kind: 'certification',
+          type: 'CERTIFICATION',
+          period: '2024',
+          title: 'Introduction to Python',
+          org: 'Sololearn',
+          description:
+            'Completed a beginner Python course: syntax, data structures, functions, and programming logic.',
+          tags: ['Python', 'Programming Basics'],
+        },
+      ],
+    },
+    contributions: {
+      kicker: 'ACTIVITY',
+      heading: 'Contributions',
+      headingEm: 'in the last year.',
+      description: 'My public commit and contribution rhythm on GitHub.',
+      aria: 'GitHub contributions in the last year',
     },
     services: {
       kicker: 'SERVICES',
@@ -761,12 +884,40 @@ export const content = {
       ctaCopied: 'Email Copied!',
       contactTitle: 'Connect',
     },
+    ai: {
+      open: 'Ask AI about Afnan',
+      close: 'Close assistant',
+      title: 'Afnan AI',
+      subtitle: 'Portfolio assistant · online',
+      clear: 'Restart conversation',
+      welcome:
+        "Hi! I'm Afnan's portfolio assistant. Ask me anything about his experience, projects, skills, or how to get in touch.",
+      suggestions: [
+        'What projects has Afnan built?',
+        'Which technologies does he use?',
+        'How can I contact Afnan?',
+        'What is his latest experience?',
+        'What certificates does Afnan have?',
+        'What services does Afnan offer?',
+        'Tell me about the MediQueue project',
+        'Tell me about the GoWisata project',
+        'What is Afnan’s educational background?',
+        'Where can I view Afnan’s GitHub?',
+      ],
+      placeholder: 'Type your question...',
+      send: 'Send',
+      typing: 'Afnan AI is typing',
+      error:
+        'Sorry, the assistant is unavailable right now. Please try again shortly, or contact Afnan by email in the contact section.',
+      disclaimer: 'AI can make mistakes — confirm important details directly.',
+    },
     ui: {
       talk: "Let's talk",
       viewWork: 'View my work',
       scrollExplore: 'SCROLL TO EXPLORE',
       projectsShown: 'projects shown',
       close: 'Close',
+      backToTop: 'Back to top',
     },
   },
 }

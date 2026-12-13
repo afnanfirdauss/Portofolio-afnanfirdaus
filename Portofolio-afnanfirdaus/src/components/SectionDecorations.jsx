@@ -78,6 +78,21 @@ export default function SectionDecorations({ variant = 'default' }) {
         </>
       )}
 
+      {variant === 'journey' && (
+        <>
+          <svg className="decor-shape decor-star-tl" viewBox="0 0 64 64" fill="none">
+            <path
+              d="M32 4L39.5 24.5L60 32L39.5 39.5L32 60L24.5 39.5L4 32L24.5 24.5L32 4Z"
+              fill="#7C5CFF"
+              stroke="currentColor"
+              strokeWidth="4"
+              strokeLinejoin="round"
+            />
+          </svg>
+          <span className="decor-badge decor-tag-br mono-text">LEARN / BUILD</span>
+        </>
+      )}
+
       {variant === 'projects' && (
         <>
           <svg className="decor-shape decor-squiggle-tr" viewBox="0 0 120 36" fill="none">
