@@ -19,7 +19,7 @@ export default function Projects({
   setSelectedProject,
 }) {
   return (
-    <section className="section-padding dot-pattern border-top-thick" id="proyek">
+    <section className="section-padding border-top-thick" id="proyek">
       <div className="brutal-container">
         <div className="portfolio-header-row scroll-reveal">
           <div>

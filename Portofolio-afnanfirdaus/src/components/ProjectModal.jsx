@@ -56,6 +56,26 @@ export default function ProjectModal({ project, projectSection, ui, onClose }) {
           </div>
 
           <dl className="modal-detail-dl">
+            {project.detail && (
+              <>
+                <div>
+                  <dt>{projectSection.labels.challenge}</dt>
+                  <dd>{project.detail.challenge}</dd>
+                </div>
+                <div>
+                  <dt>{projectSection.labels.solution}</dt>
+                  <dd>{project.detail.solution}</dd>
+                </div>
+                <div>
+                  <dt>{projectSection.labels.result}</dt>
+                  <dd>{project.detail.result}</dd>
+                </div>
+              </>
+            )}
+            <div>
+              <dt>{projectSection.labels.role}</dt>
+              <dd>{project.role}</dd>
+            </div>
             <div>
               <dt>{projectSection.labels.stack}</dt>
               <dd>{project.tech.join(', ')}</dd>

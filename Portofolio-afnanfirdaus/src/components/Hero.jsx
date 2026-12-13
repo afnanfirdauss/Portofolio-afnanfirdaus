@@ -4,7 +4,7 @@ const PILL_VARIANTS = ['pill-yellow', 'pill-purple', 'pill-teal', 'pill-coral']
 
 export default function Hero({ hero, profile, wordIndex }) {
   return (
-    <header className="hero-section dot-pattern" id="beranda">
+    <header className="hero-section" id="beranda">
       <div className="brutal-container">
         <div className="hero-grid">
           <div>
@@ -91,7 +91,7 @@ export default function Hero({ hero, profile, wordIndex }) {
             </div>
 
             <div className="floating-sticker sticker-top">
-              <i className="bi bi-lightning-charge-fill" aria-hidden="true" /> Clean Code
+              <i className="bi bi-lightning-charge-fill" aria-hidden="true" /> 
             </div>
             <div className="floating-sticker sticker-bottom">
               <i className="bi bi-palette-fill" aria-hidden="true" /> UI/UX First

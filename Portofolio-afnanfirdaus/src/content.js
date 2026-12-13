@@ -4,7 +4,7 @@ export const content = {
       brand: 'AFNAN',
       brandSuffix: '/DEV',
       name: 'Muhamad Afnan Firdaus',
-      role: 'Web Development',
+      role: '',
       email: 'mafnanfirdaus5@gmail.com',
       github: 'https://github.com/afnanfirdauss',
       location: 'Indonesia — remote worldwide',
@@ -165,6 +165,14 @@ export const content = {
           'Kalkulator jumlah tiket dan total pembayaran',
           'E-ticket dengan kode booking unik',
         ],
+        detail: {
+          challenge:
+            'Pemesanan tiket wisata yang masih manual membuat wisatawan sulit membandingkan destinasi dan total biaya.',
+          solution:
+            'Katalog interaktif dengan filter, form pemesanan dengan kalkulator harga, serta e-ticket otomatis.',
+          result:
+            'Pengguna bisa mencari destinasi, menghitung biaya, dan menyimpan tiket dalam satu alur yang jelas.',
+        },
         caseStudy: {
           overview:
             'GoWisata lahir dari kebutuhan wisatawan yang ingin memesan tiket tanpa berpindah-pindah halaman. Studi kasus ini berfokus pada penyatuan pencarian destinasi, perbandingan biaya, dan penerbitan e-ticket dalam satu alur yang sederhana.',
@@ -226,6 +234,14 @@ export const content = {
           'Pencarian ringan dan cepat',
           'Navigasi nyaman di perangkat mobile',
         ],
+        detail: {
+          challenge:
+            'Informasi destinasi yang berat dan berantai membuat calon wisatawan cepat bosan.',
+          solution:
+            'Landing page visual dengan hierarki cerita, pencarian ringan, dan navigasi yang nyaman di ponsel.',
+          result:
+            'Pengunjung lebih mudah menemukan inspirasi destinasi dan melanjutkan ke halaman detail.',
+        },
         caseStudy: {
           overview:
             'Jelajah Nusantara dirancang sebagai pintu masuk untuk menemukan destinasi di Indonesia. Studi kasus ini menyoroti bagaimana cerita visual, pencarian ringan, dan navigasi mobile dipadukan agar pengunjung betah menjelajah.',
@@ -365,7 +381,7 @@ export const content = {
       brand: 'AFNAN',
       brandSuffix: '/DEV',
       name: 'Muhamad Afnan Firdaus',
-      role: 'Web Development',
+      role: '',
       email: 'mafnanfirdaus5@gmail.com',
       github: 'https://github.com/afnanfirdauss',
       location: 'Indonesia - Tasikmalaya, JawaBarat',
