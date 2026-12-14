@@ -74,6 +74,7 @@ export default function Home() {
     const handleKeyDown = (event) => {
       if (event.key === 'Escape') {
         setSelectedProject(null)
+        setMobileMenuOpen(false)
       }
     }
     window.addEventListener('keydown', handleKeyDown)

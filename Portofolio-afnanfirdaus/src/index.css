@@ -40,6 +40,21 @@ a {
   color: inherit;
 }
 
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Remove the default focus ring for mouse/touch, keep one for keyboards. */
+:where(a, button, input, textarea, select, summary, [tabindex]):focus:not(:focus-visible) {
+  outline: none;
+}
+
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 3px solid #7C5CFF;
+  outline-offset: 3px;
+}
+
 button,
 input {
   font-family: inherit;

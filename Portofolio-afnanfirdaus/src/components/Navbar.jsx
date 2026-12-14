@@ -81,17 +81,26 @@ export default function Navbar({
             </button>
             <button
               type="button"
-              className="brutal-toggler"
-              aria-label="Toggle navigation"
+              className={`brutal-toggler${mobileMenuOpen ? ' is-open' : ''}`}
+              aria-label={mobileMenuOpen ? 'Tutup navigasi' : 'Buka navigasi'}
               aria-expanded={mobileMenuOpen}
+              aria-controls="navbar-mobile-panel"
               onClick={() => setMobileMenuOpen((open) => !open)}
             >
-              <i className={`bi ${mobileMenuOpen ? 'bi-x-lg' : 'bi-list'}`} />
+              <span className="toggler-icon" aria-hidden="true">
+                <span className="toggler-bar" />
+                <span className="toggler-bar" />
+                <span className="toggler-bar" />
+              </span>
             </button>
           </div>
         </div>
 
-        <div className={`navbar-mobile-panel${mobileMenuOpen ? ' open' : ''}`}>
+        <div
+          id="navbar-mobile-panel"
+          className={`navbar-mobile-panel${mobileMenuOpen ? ' open' : ''}`}
+          aria-hidden={!mobileMenuOpen}
+        >
           {navItems.map((item) => (
             <a
               key={item.href}
