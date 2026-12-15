@@ -1,12 +1,19 @@
+﻿import { useRef } from 'react'
 import goWisataThumb from '../assets/screenshots/gowisata.jpg'
 import mediQueueThumb from '../assets/screenshots/mediqueue.jpg'
 import jelajahThumb from '../assets/screenshots/jelajah-nusantara.png'
+import todoListThumb from '../assets/screenshots/a-todolist.png'
+import jadwalSholatThumb from '../assets/screenshots/aplikasi-jadwal-sholat.png'
+import nuvaThumb from '../assets/screenshots/nuva-marketplace.jpg'
 import SectionDecorations from './SectionDecorations.jsx'
 
 const PROJECT_THUMBS = {
   GoWisata: goWisataThumb,
   MediQueue: mediQueueThumb,
   'Jelajah Nusantara': jelajahThumb,
+  'A-To-DoList': todoListThumb,
+  'Al-Hilal Jadwal Sholat': jadwalSholatThumb,
+  'NUVA Marketplace': nuvaThumb,
 }
 
 export default function Projects({
@@ -19,6 +26,17 @@ export default function Projects({
   setSearch,
   setSelectedProject,
 }) {
+  const trackRef = useRef(null)
+
+  const scrollByCard = (direction) => {
+    const track = trackRef.current
+    if (!track) return
+    const card = track.querySelector('.project-card')
+    const cardWidth = card ? card.offsetWidth : 320
+    const gap = 24
+    track.scrollBy({ left: direction * (cardWidth + gap), behavior: 'smooth' })
+  }
+
   return (
     <section className="section-padding border-top-thick" id="proyek">
       <SectionDecorations variant="projects" />
@@ -30,6 +48,24 @@ export default function Projects({
               {projectSection.heading} <em>{projectSection.headingEm}</em>
             </h2>
             <p className="section-desc">{projectSection.description}</p>
+          </div>
+          <div className="project-slider-nav" aria-label="Geser proyek">
+            <button
+              type="button"
+              className="brutal-btn brutal-btn-white brutal-btn-sm project-nav-btn"
+              onClick={() => scrollByCard(-1)}
+              aria-label="Proyek sebelumnya"
+            >
+              <i className="bi bi-arrow-left" aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              className="brutal-btn brutal-btn-yellow brutal-btn-sm project-nav-btn"
+              onClick={() => scrollByCard(1)}
+              aria-label="Proyek berikutnya"
+            >
+              <i className="bi bi-arrow-right" aria-hidden="true" />
+            </button>
           </div>
         </div>
 
@@ -64,11 +100,19 @@ export default function Projects({
           {filteredProjects.length} {ui.projectsShown}
         </p>
 
-        <div className="project-grid">
+        <div className="project-grid" ref={trackRef}>
           {filteredProjects.map((project) => {
             const thumbSrc = PROJECT_THUMBS[project.name]
             return (
-              <article className="brutal-card project-card scroll-reveal" key={project.name}>
+              <article
+                className="brutal-card project-card scroll-reveal"
+                key={project.name}
+                onClick={() => setSelectedProject(project)}
+                onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setSelectedProject(project) } }}
+                tabIndex={0}
+                role="button"
+                aria-label={`${projectSection.labels.detail} ${project.name}`}
+              >
                 <div className={`project-thumb${thumbSrc ? '' : ' thumb-teal'}`}>
                   {thumbSrc ? (
                     <img
@@ -79,7 +123,7 @@ export default function Projects({
                     />
                   ) : (
                     <div className="project-thumb-fallback">
-                      <i className="bi bi-compass-fill" aria-hidden="true" />
+                      <i className="bi bi-window-stack" aria-hidden="true" />
                       <span>{project.name}</span>
                     </div>
                   )}
@@ -102,7 +146,7 @@ export default function Projects({
                     <button
                       type="button"
                       className="brutal-btn brutal-btn-white brutal-btn-sm"
-                      onClick={() => setSelectedProject(project)}
+                      onClick={(e) => { e.stopPropagation(); setSelectedProject(project) }}
                     >
                       {projectSection.labels.detail}{' '}
                       <i className="bi bi-eye" aria-hidden="true" />
@@ -113,6 +157,7 @@ export default function Projects({
                       target="_blank"
                       rel="noreferrer"
                       aria-label={`${projectSection.labels.repository} ${project.name}`}
+                      onClick={(e) => e.stopPropagation()}
                     >
                       GitHub <i className="bi bi-arrow-up-right" aria-hidden="true" />
                     </a>
