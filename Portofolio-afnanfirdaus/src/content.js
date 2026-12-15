@@ -7,7 +7,7 @@
       role: '',
       email: 'mafnanfirdaus5@gmail.com',
       github: 'https://github.com/afnanfirdauss',
-      location: 'Indonesia â€” remote worldwide',
+      location: 'Indonesia remote worldwide',
     },
     navigation: [
       { label: 'Beranda', href: '#beranda' },
@@ -21,7 +21,7 @@
       availability: 'TERSEDIA UNTUK PELUANG',
       title: ['Muhamad', 'Afnan', 'Firdaus'],
       intro:
-        'Halo, saya Afnan Firdaus â€” Web Development yang membangun pengalaman web modern, rapi, dan berguna.',
+        'Halo, saya Afnan Firdaus Web Development yang membangun pengalaman web modern, rapi, dan berguna.',
       primaryCta: 'Lihat karya saya',
       secondaryCta: 'Mari bicara',
       tags: ['React', 'JavaScript', 'Laravel', 'Tailwind CSS'],
@@ -47,7 +47,7 @@
       link: 'Mari berkolaborasi',
       quickFacts: [
         { label: 'FOKUS', value: 'Web Development' },
-        { label: 'LOKASI', value: 'Indonesia â€” Tasikmalaya, Jawabarat' },
+        { label: 'LOKASI', value: 'Indonesia Tasikmalaya, Jawabarat' },
         { label: 'SAAT INI', value: 'Menerima proyek & kolaborasi' },
       ],
       stats: [
@@ -68,11 +68,11 @@
         {
           kind: 'experience',
           type: 'PENGALAMAN',
-          period: '2022 â€” SEKARANG',
-          title: 'Web Developer â€” Proyek Mandiri',
+          period: '2022 SEKARANG',
+          title: 'Web Developer Proyek Mandiri',
           org: 'Freelance & Proyek Pribadi',
           description:
-            'Membangun GoWisata, Jelajah Nusantara, dan MediQueue â€” dari riset alur, desain antarmuka, sampai implementasi frontend dan backend.',
+            'Membangun GoWisata, Jelajah Nusantara, dan MediQueue dari riset alur, desain antarmuka, sampai implementasi frontend dan backend.',
           tags: ['React', 'Laravel', 'Tailwind CSS'],
         },
         {
@@ -108,7 +108,7 @@
       kicker: 'LAYANAN',
       heading: 'Berkolaborasi untuk hasil yang berdampak.',
       description:
-        'Dari riset dan desain hingga kode produksi â€” satu alur kerja yang jelas.',
+        'Dari riset dan desain hingga kode produksi satu alur kerja yang jelas.',
       items: [
         {
           number: '01',
@@ -193,6 +193,10 @@
         year: 'Tahun',
         stack: 'Stack',
         repository: 'Repositori GitHub',
+        role: 'Peran',
+        challenge: 'Tantangan',
+        solution: 'Solusi',
+        result: 'Hasil',
       },
       caseStudy: {
         title: 'Studi Kasus',
@@ -634,7 +638,7 @@
     ai: {
       open: 'Tanya AI tentang Afnan',
       close: 'Tutup asisten',
-      title: 'Afnan AI',
+      title: 'Agent AI',
       subtitle: 'Asisten portofolio Â· online',
       clear: 'Mulai ulang percakapan',
       welcome:
@@ -653,10 +657,10 @@
       ],
       placeholder: 'Tulis pertanyaan...',
       send: 'Kirim',
-      typing: 'Afnan AI sedang mengetik',
+      typing: 'Agent AI sedang mengetik',
       error:
         'Maaf, asisten sedang tidak bisa dihubungi. Coba lagi sebentar lagi, atau hubungi Afnan lewat email di bagian kontak.',
-      disclaimer: 'AI bisa keliru â€” info penting sebaiknya dikonfirmasi langsung.',
+      disclaimer: 'AI bisa keliru info penting sebaiknya dikonfirmasi langsung.',
     },
     ui: {
       talk: 'Mari bicara',
@@ -689,7 +693,7 @@
       availability: 'AVAILABLE FOR OPPORTUNITIES',
       title: ['Muhamad', 'Afnan', 'Firdaus'],
       intro:
-        "Hi, I'm Afnan Firdaus â€” a Web Development building modern, clean, and useful web experiences.",
+        "Hi, I'm Afnan Firdaus a Web Development building modern, clean, and useful web experiences.",
       primaryCta: 'View my work',
       secondaryCta: "Let's talk",
       tags: ['React', 'JavaScript', 'Laravel', 'Tailwind CSS'],
@@ -715,7 +719,7 @@
       link: "Let's collaborate",
       quickFacts: [
         { label: 'FOCUS', value: 'Frontend & full-stack development' },
-        { label: 'LOCATION', value: 'Indonesia â€” remote worldwide' },
+        { label: 'LOCATION', value: 'Indonesia remote worldwide' },
         { label: 'CURRENTLY', value: 'Open to projects & collaboration' },
       ],
       stats: [
@@ -735,11 +739,11 @@
         {
           kind: 'experience',
           type: 'EXPERIENCE',
-          period: '2022 â€” PRESENT',
-          title: 'Web Developer â€” Independent Projects',
+          period: '2022 PRESENT',
+          title: 'Web Developer Independent Projects',
           org: 'Freelance & Personal Projects',
           description:
-            'Building GoWisata, Jelajah Nusantara, and MediQueue â€” from flow research and interface design to frontend and backend implementation.',
+            'Building GoWisata, Jelajah Nusantara, and MediQueue from flow research and interface design to frontend and backend implementation.',
           tags: ['React', 'Laravel', 'Tailwind CSS'],
         },
         {
@@ -775,7 +779,7 @@
       kicker: 'SERVICES',
       heading: 'Collaborating for impactful results.',
       description:
-        'From research and design to production code â€” one clear workflow.',
+        'From research and design to production code one clear workflow.',
       items: [
         {
           number: '01',
@@ -860,6 +864,10 @@
         year: 'Year',
         stack: 'Stack',
         repository: 'GitHub Repository',
+        role: 'Role',
+        challenge: 'Challenge',
+        solution: 'Solution',
+        result: 'Result',
       },
       caseStudy: {
         title: 'Case Study',
@@ -1301,7 +1309,7 @@
     ai: {
       open: 'Ask AI about Afnan',
       close: 'Close assistant',
-      title: 'Afnan AI',
+      title: 'Agent AI',
       subtitle: 'Portfolio assistant Â· online',
       clear: 'Restart conversation',
       welcome:
@@ -1320,10 +1328,10 @@
       ],
       placeholder: 'Type your question...',
       send: 'Send',
-      typing: 'Afnan AI is typing',
+      typing: 'Agent AI is typing',
       error:
         'Sorry, the assistant is unavailable right now. Please try again shortly, or contact Afnan by email in the contact section.',
-      disclaimer: 'AI can make mistakes â€” confirm important details directly.',
+      disclaimer: 'AI can make mistakes confirm important details directly.',
     },
     ui: {
       talk: "Let's talk",
@@ -1345,3 +1353,6 @@ export const skillMarquee = [
   { name: 'Laravel', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg' },
   { name: 'MySQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg' },
 ]
+
+
+

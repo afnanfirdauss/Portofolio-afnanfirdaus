@@ -1828,6 +1828,7 @@ html.page-loaded .portfolio>.brutal-footer {
 .project-card-actions {
   display: flex;
   gap: 10px;
+  flex-wrap: wrap;
 }
 
 .project-card-actions .brutal-btn {
@@ -2163,6 +2164,7 @@ html.page-loaded .portfolio>.brutal-footer {
   display: flex;
   justify-content: flex-end;
   gap: 10px;
+  flex-wrap: wrap;
 }
 
 /* Responsive */

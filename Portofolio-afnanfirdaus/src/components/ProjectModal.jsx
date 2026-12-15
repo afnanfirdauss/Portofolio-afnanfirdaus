@@ -11,6 +11,8 @@ export default function ProjectModal({ project, projectSection, ui, onClose }) {
     }
   }, [project])
 
+
+
   if (!project) return null
 
   return createPortal(
@@ -160,6 +162,7 @@ export default function ProjectModal({ project, projectSection, ui, onClose }) {
             {projectSection.labels.repository}{' '}
             <i className="bi bi-arrow-up-right" aria-hidden="true" />
           </a>
+
           <button
             type="button"
             className="brutal-btn brutal-btn-dark brutal-btn-sm"

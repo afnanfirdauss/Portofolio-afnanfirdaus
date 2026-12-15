@@ -1,5 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { content, skillMarquee } from '../content.js'
+
+const projectSlug = (name = '') =>
+  name
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, '')
 import Navbar from '../components/Navbar.jsx'
 import Hero from '../components/Hero.jsx'
 import TechMarquee from '../components/TechMarquee.jsx'
@@ -156,6 +162,41 @@ export default function Home() {
       return matchesCategory && matchesSearch
     })
   }, [filter, search, projects])
+
+  // Open project from URL (?project=slug) on first load
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const slug = params.get('project')
+    if (!slug) return
+    const match = projects.find((p) => projectSlug(p.name) === slug)
+    if (match) {
+      setSelectedProject(match)
+      requestAnimationFrame(() => {
+        document.getElementById('proyek')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      })
+    }
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Keep modal project in sync when language changes
+  useEffect(() => {
+    if (!selectedProject) return
+    const slug = projectSlug(selectedProject.name)
+    const match = projects.find((p) => projectSlug(p.name) === slug)
+    if (match && match !== selectedProject) setSelectedProject(match)
+  }, [lang, projects]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Sync selected project to URL (shareable link)
+  useEffect(() => {
+    const url = new URL(window.location.href)
+    if (selectedProject) {
+      url.searchParams.set('project', projectSlug(selectedProject.name))
+      window.history.replaceState({}, '', url)
+    } else if (url.searchParams.has('project')) {
+      url.searchParams.delete('project')
+      const next = url.pathname + (url.search ? url.search : '') + (url.hash || '#proyek')
+      window.history.replaceState({}, '', next)
+    }
+  }, [selectedProject])
 
   const handleCopyEmail = async () => {
     try {
