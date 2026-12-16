@@ -15,13 +15,18 @@ export default function Certificates({ certificates }) {
   useEffect(() => {
     if (!selectedImage) return undefined
     const originalOverflow = document.body.style.overflow
+    const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth
     document.body.style.overflow = 'hidden'
+    if (scrollbarWidth > 0) {
+      document.body.style.paddingRight = `${scrollbarWidth}px`
+    }
     const onKeyDown = (event) => {
       if (event.key === 'Escape') setSelectedImage(null)
     }
     window.addEventListener('keydown', onKeyDown)
     return () => {
       document.body.style.overflow = originalOverflow
+      document.body.style.paddingRight = ''
       window.removeEventListener('keydown', onKeyDown)
     }
   }, [selectedImage])
@@ -52,7 +57,7 @@ export default function Certificates({ certificates }) {
               <button
                 type="button"
                 className="brutal-card certificate-card certificate-card-button scroll-reveal"
-                key={cert.title}
+                key={cert.fileKey}
                 onClick={() => setSelectedImage({ src: imageSrc, title: cert.title })}
               >
                 <div className="certificate-image-wrap">

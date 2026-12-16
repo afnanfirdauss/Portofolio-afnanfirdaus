@@ -7,6 +7,8 @@ export default function About({ about, profile, lang }) {
       <div className="brutal-container">
         <div className="about-grid">
           <div className="brutal-card about-card-visual scroll-reveal">
+            <span className="about-shape about-shape-star" aria-hidden="true">✦</span>
+            <span className="about-shape about-shape-code mono-text" aria-hidden="true">&lt;/&gt;</span>
             <div className="about-frame">
               <div className="about-profile-head">
                 <div className="about-avatar">A</div>
@@ -44,11 +46,11 @@ export default function About({ about, profile, lang }) {
               {about.heading} <em>{about.headingEm}</em>
             </h2>
 
-            <div className="about-paragraphs">
+            <article className="brutal-card about-paragraph-card">
               {about.paragraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
-            </div>
+            </article>
 
             <div className="about-stats-grid">
               {about.stats.map((stat) => (

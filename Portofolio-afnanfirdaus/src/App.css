@@ -811,8 +811,42 @@
 }
 
 .about-card-visual {
+  position: relative;
   background-color: #FFDE59;
   padding: 20px;
+}
+
+.about-shape {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2.5px solid #121212;
+  border-radius: 8px;
+  box-shadow: 3px 3px 0px #121212;
+  pointer-events: none;
+}
+
+.about-shape-star {
+  top: -20px;
+  right: -14px;
+  width: 44px;
+  height: 44px;
+  background-color: #7C5CFF;
+  color: #FFFFFF;
+  font-size: 1.4rem;
+  transform: rotate(12deg);
+}
+
+.about-shape-code {
+  bottom: -18px;
+  left: -16px;
+  padding: 6px 10px;
+  background-color: #4ECDC4;
+  color: #121212;
+  font-size: 0.8rem;
+  font-weight: 700;
+  transform: rotate(-8deg);
 }
 
 .about-frame {
@@ -897,6 +931,26 @@
   gap: 14px;
   margin-bottom: 24px;
   color: #242424;
+}
+
+.about-paragraph-card {
+  display: grid;
+  gap: 12px;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+}
+
+.about-paragraph-card:hover {
+  transform: none;
+  box-shadow: 6px 6px 0px #121212;
+}
+
+[data-theme="dark"] .about-paragraph-card:hover {
+  box-shadow: 6px 6px 0px #F4EFE0;
+}
+
+.about-paragraph-card p {
+  margin: 0;
 }
 
 .about-stats-grid {
@@ -1054,7 +1108,7 @@
 /* Tech Marquee (below hero) */
 .tech-marquee-section {
   background-color: #FFFFFF;
-  padding: 22px 0;
+  padding: 14px 0;
   overflow: hidden;
 }
 
@@ -1068,8 +1122,8 @@
 .skills-track {
   display: flex;
   width: max-content;
-  gap: 16px;
-  padding: 8px 8px;
+  gap: 12px;
+  padding: 6px 6px;
   animation: skills-scroll 28s linear infinite;
 }
 
@@ -1083,30 +1137,30 @@
   }
 
   to {
-    transform: translateX(calc(-50% - 8px));
+    transform: translateX(calc(-50% - 6px));
   }
 }
 
 .skill-card {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
   background-color: #FFFFFF;
   color: #121212;
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
-  font-size: 0.96rem;
-  padding: 12px 20px;
-  border: 2.5px solid #121212;
-  border-radius: 10px;
-  box-shadow: 3px 3px 0px #121212;
+  font-size: 0.82rem;
+  padding: 7px 12px;
+  border: 2px solid #121212;
+  border-radius: 8px;
+  box-shadow: 2px 2px 0px #121212;
   white-space: nowrap;
   flex-shrink: 0;
 }
 
 .skill-icon {
-  width: 32px;
-  height: 32px;
+  width: 22px;
+  height: 22px;
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -2973,21 +3027,14 @@ html.page-loaded .portfolio>.brutal-footer {
   margin-bottom: 2px;
 }
 
-.journey-org {
-  font-size: 0.86rem;
-  font-weight: 700;
-  color: #7C5CFF;
-  margin-bottom: 8px;
-}
-
 .journey-desc {
   font-size: 0.9rem;
   color: #4A4A4A;
   margin-bottom: 12px;
 }
 
-.journey-card .mini-tech-list {
-  margin-bottom: 0;
+.journey-link {
+  margin-top: 2px;
 }
 
 /* GitHub contributions heatmap */
@@ -3536,10 +3583,6 @@ html.page-loaded .portfolio>.brutal-footer {
 [data-theme="dark"] .contrib-months span,
 [data-theme="dark"] .contrib-weekdays span {
   color: #D6D0C2;
-}
-
-[data-theme="dark"] .journey-org {
-  color: #B9A8FF;
 }
 
 [data-theme="dark"] .journey-timeline::before {

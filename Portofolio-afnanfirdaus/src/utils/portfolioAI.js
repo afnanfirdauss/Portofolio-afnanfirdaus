@@ -69,7 +69,7 @@ export function buildSystemPrompt(t) {
     ...about.paragraphs.map((paragraph) => `- ${paragraph}`),
     'Journey:',
     ...journey.items.map(
-      (item) => `- ${item.period} | ${item.title} at ${item.org}. ${item.description}`,
+      (item) => `- ${item.period} | ${item.title}. ${item.description}`,
     ),
     'Services:',
     ...services.items.map((service) => `- ${service.title}: ${service.description}`),
@@ -218,7 +218,7 @@ export function answerLocally(question, t) {
   if (/(pengalaman|experience|karir|kerja|journey|riwayat|kuliah|pendidikan)/i.test(q)) {
     const latest = journey.items
       .slice(0, 3)
-      .map((item) => `${item.period}: ${item.title} di ${item.org}`)
+      .map((item) => `${item.period}: ${item.title}`)
       .join('; ')
     return isId
       ? `Perjalanan terbaru ${profile.name}: ${latest}.`

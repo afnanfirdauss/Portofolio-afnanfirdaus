@@ -30,16 +30,13 @@ export default function Experience({ journey }) {
                   </div>
 
                   <h3>{item.title}</h3>
-                  <p className="journey-org">{item.org}</p>
                   <p className="journey-desc">{item.description}</p>
 
-                  <div className="mini-tech-list" aria-label="Tags">
-                    {item.tags.map((tag) => (
-                      <span className="mini-tech" key={tag}>
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
+                  {item.linkLabel && item.linkHref && (
+                    <a className="brutal-btn brutal-btn-sm brutal-btn-yellow journey-link" href={item.linkHref}>
+                      {item.linkLabel} <i className="bi bi-arrow-up-right" aria-hidden="true" />
+                    </a>
+                  )}
                 </article>
               </li>
             ))}

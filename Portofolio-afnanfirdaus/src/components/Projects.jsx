@@ -13,7 +13,7 @@ const PROJECT_THUMBS = {
   'Jelajah Nusantara': jelajahThumb,
   'A-To-DoList': todoListThumb,
   'Al-Hilal Jadwal Sholat': jadwalSholatThumb,
-  'NUVA Marketplace': nuvaThumb,
+  'NUVE Marketplace': nuvaThumb,
 }
 
 export default function Projects({

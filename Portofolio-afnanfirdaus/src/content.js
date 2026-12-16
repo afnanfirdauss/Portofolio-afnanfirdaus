@@ -7,7 +7,7 @@
       role: '',
       email: 'mafnanfirdaus5@gmail.com',
       github: 'https://github.com/afnanfirdauss',
-      location: 'Indonesia remote worldwide',
+      location: 'Tasikmalaya, Jawa Barat, Indonesia ',
     },
     navigation: [
       { label: 'Beranda', href: '#beranda' },
@@ -38,17 +38,18 @@
     },
     about: {
       kicker: 'TENTANG',
-      heading: 'Developer yang berpikir desain.',
-      headingEm: 'Detail yang jadi kebiasaan.',
+      heading: 'Muhamad Afnan Firdaus.',
+      headingEm: 'MAHASISWA INFORMATIKA',
       paragraphs: [
-        'Saya suka mengubah ide menjadi produk digital yang terasa sederhana, jelas, dan bermakna. Dari sketsa pertama sampai baris kode terakhir, saya peduli pada cara kerja dan cara orang menggunakannya.',
-        'Toolkit saya mencakup React, Tailwind CSS, JavaScript, PHP, Laravel, dan MySQL. Saya terus mencari cara untuk membangun pengalaman yang lebih baik.',
+        'Saya adalah mahasiswa Teknik Informatika di Universitas Perjuangan Tasikmalaya dengan ketertarikan besar pada dunia teknologi, terutama pengembangan website dan aplikasi. Saya terus belajar, mengasah kemampuan, dan mengeksplorasi teknologi baru untuk menghasilkan karya yang relevan.',
+        'Saya fokus pada Web Development, baik Front-End maupun Back-End. Saya senang mempelajari pemrograman, merancang antarmuka yang jelas, mengelola database, dan membangun aplikasi yang fungsional serta bermanfaat bagi pengguna.',
+        'Bagi saya, setiap proses belajar dan proyek adalah kesempatan untuk tumbuh, memperluas pengalaman, dan mempersiapkan diri menjadi profesional di bidang teknologi informasi.',
       ],
       link: 'Mari berkolaborasi',
       quickFacts: [
         { label: 'FOKUS', value: 'Web Development' },
         { label: 'LOKASI', value: 'Indonesia Tasikmalaya, Jawabarat' },
-        { label: 'SAAT INI', value: 'Menerima proyek & kolaborasi' },
+        { label: 'SAAT INI', value: 'Mahasiswa Universitas Perjuangan' },
       ],
       stats: [
         { value: '06', suffix: '+', label: 'PROYEK PILIHAN' },
@@ -66,34 +67,32 @@
       timelineLabel: 'PENGALAMAN & PENDIDIKAN',
       items: [
         {
-          kind: 'experience',
-          type: 'PENGALAMAN',
-          period: '2022 SEKARANG',
-          title: 'Web Developer Proyek Mandiri',
-          org: 'Freelance & Proyek Pribadi',
+          kind: 'education',
+          type: 'PENDIDIKAN',
+          period: '2024 - Sekarang',
+          title: 'Mahasiswa Universitas Perjuangan',
           description:
-            'Membangun GoWisata, Jelajah Nusantara, dan MediQueue dari riset alur, desain antarmuka, sampai implementasi frontend dan backend.',
-          tags: ['React', 'Laravel', 'Tailwind CSS'],
+            'Menempuh studi dengan fokus rekayasa perangkat lunak, struktur data dan pengembangan web.',
+          linkLabel: 'Lihat sertifikat',
+          linkHref: '#sertifikat',
+        },
+        {
+          kind: 'practice',
+          type: 'PRAKTIK',
+          period: '2024 - Sekarang',
+          title: 'Proyek Web Fullstack Tugas Mandiri & Tugas Kuliah',
+          description:
+            'Mempelajari dasar software engineering, alur kerja tim produk, dan praktik pengembangan web modern.',
+          linkLabel: 'Lihat proyek',
+          linkHref: '#proyek',
         },
         {
           kind: 'education',
           type: 'PENDIDIKAN',
-          period: '2026',
-          title: 'Intro to Software Engineering',
-          org: 'RevoU Â· Coding Camp',
+          period: '2021 - 2024',
+          title: 'SMA Sekolah Menengah Atas SMA Negeri 5 Tasikmalaya',
           description:
-            'Mempelajari dasar software engineering, alur kerja tim produk, dan praktik pengembangan web modern.',
-          tags: ['Software Engineering', 'Web Development'],
-        },
-        {
-          kind: 'certification',
-          type: 'SERTIFIKASI',
-          period: '2024',
-          title: 'Pengenalan Python',
-          org: 'Sololearn',
-          description:
-            'Menyelesaikan kelas dasar Python: sintaks, struktur data, fungsi, dan logika pemrograman.',
-          tags: ['Python', 'Dasar Pemrograman'],
+            'Menyelesaikan pendidikan menengah atas dan mulai belajar basic pemograman web secara otodidak.',
         },
       ],
     },
@@ -557,7 +556,7 @@
       },
       {
         number: '06',
-        name: 'NUVA Marketplace',
+        name: 'NUVE Marketplace',
         category: 'web',
         type: 'E-COMMERCE / WEB APP',
         description:
@@ -581,7 +580,7 @@
         },
         caseStudy: {
           overview:
-            'NUVA Marketplace adalah proyek e-commerce fashion dengan fokus pada tampilan minimalis dan alur belanja yang mulus. Studi kasus ini mencakup sisi storefront pelanggan dan panel admin dalam satu sistem.',
+            'NUVE Marketplace adalah proyek e-commerce fashion dengan fokus pada tampilan minimalis dan alur belanja yang mulus. Studi kasus ini mencakup sisi storefront pelanggan dan panel admin dalam satu sistem.',
           goals: [
             'Membuat pengalaman belanja yang cepat, modern, dan nyaman di berbagai perangkat.',
             'Menyediakan alur checkout yang aman dengan perhitungan harga di sisi server.',
@@ -710,17 +709,18 @@
     },
     about: {
       kicker: 'ABOUT',
-      heading: 'A developer who thinks design.',
-      headingEm: 'Detail as a habit.',
+      heading: 'Muhamad Afnan Firdaus.',
+      headingEm: 'INFORMATICS STUDENT',
       paragraphs: [
-        'I enjoy turning ideas into digital products that feel simple, clear, and meaningful. From the first sketch to the last line of code, I care about how it works and how people use it.',
-        'My toolkit includes React, Tailwind CSS, JavaScript, PHP, Laravel, and MySQL. I keep looking for ways to build better experiences.',
+        'I am an Informatics Engineering student at Universitas Perjuangan Tasikmalaya with a strong interest in technology, especially web and application development. I keep learning, sharpening my skills, and exploring new technologies to build work that truly matters.',
+        'My focus is Web Development, both Front-End and Back-End. I enjoy programming, designing clear interfaces, managing databases, and building functional applications that are useful for people.',
+        'For me, every learning process and project is a chance to grow, gain experience, and prepare myself to become a professional in information technology.',
       ],
       link: "Let's collaborate",
       quickFacts: [
-        { label: 'FOCUS', value: 'Frontend & full-stack development' },
-        { label: 'LOCATION', value: 'Indonesia remote worldwide' },
-        { label: 'CURRENTLY', value: 'Open to projects & collaboration' },
+        { label: 'FOCUS', value: 'Web Development' },
+        { label: 'LOCATION', value: 'Indonesia Tasikmalaya, Indonesia' },
+        { label: 'CURRENTLY', value: 'Student at Universitas Perjuangan' },
       ],
       stats: [
         { value: '06', suffix: '+', label: 'SELECTED PROJECTS' },
@@ -741,30 +741,28 @@
           type: 'EXPERIENCE',
           period: '2022 PRESENT',
           title: 'Web Developer Independent Projects',
-          org: 'Freelance & Personal Projects',
           description:
             'Building GoWisata, Jelajah Nusantara, and MediQueue from flow research and interface design to frontend and backend implementation.',
-          tags: ['React', 'Laravel', 'Tailwind CSS'],
+          linkLabel: 'View projects',
+          linkHref: '#proyek',
         },
         {
           kind: 'education',
           type: 'EDUCATION',
           period: '2026',
           title: 'Intro to Software Engineering',
-          org: 'RevoU Â· Coding Camp',
           description:
             'Exploring software engineering fundamentals, product team workflows, and modern web development practices.',
-          tags: ['Software Engineering', 'Web Development'],
+          linkLabel: 'View certificate',
+          linkHref: '#sertifikat',
         },
         {
           kind: 'certification',
           type: 'CERTIFICATION',
           period: '2024',
           title: 'Introduction to Python',
-          org: 'Sololearn',
           description:
             'Completed a beginner Python course: syntax, data structures, functions, and programming logic.',
-          tags: ['Python', 'Programming Basics'],
         },
       ],
     },
@@ -1228,7 +1226,7 @@
       },
       {
         number: '06',
-        name: 'NUVA Marketplace',
+        name: 'NUVE Marketplace',
         category: 'web',
         type: 'E-COMMERCE / WEB APP',
         description:
@@ -1252,7 +1250,7 @@
         },
         caseStudy: {
           overview:
-            'NUVA Marketplace is a fashion e-commerce project focused on a minimalist look and a smooth shopping flow. This case study covers both the customer storefront and the admin panel in one system.',
+            'NUVE Marketplace is a fashion e-commerce project focused on a minimalist look and a smooth shopping flow. This case study covers both the customer storefront and the admin panel in one system.',
           goals: [
             'Create a fast, modern shopping experience across devices.',
             'Provide a safe checkout flow with server-side price calculation.',
